@@ -143,7 +143,7 @@ public class CellBroadcastSettings extends PreferenceActivity {
 
         @Override
         public void onTabSelected(Tab tab, FragmentTransaction ft) {
-            ft.add(android.R.id.content, mFragment, tag);
+            ft.replace(android.R.id.content, mFragment, tag);
             sPhoneId = phoneId;
             Log.d(TAG, "onTabSelected  sPhoneId:" + sPhoneId);
         }
